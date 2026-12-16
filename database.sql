@@ -2,8 +2,8 @@
 --  X-Mas Tech Store  -  database.sql
 --  Import this file in phpMyAdmin (Import tab). It creates the
 --  database 'tech_store', all tables and sample data.
---  Admin login:    admin@X-Mas.test    / admin123
---  Customer login: customer@X-Mas.test / customer123
+--  Admin login:    admin@Xi-Mas.test    / admin123
+--  Customer login: customer@Xi-Mas.test / customer123
 -- ============================================================
 CREATE DATABASE IF NOT EXISTS tech_store CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE tech_store;

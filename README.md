@@ -7,8 +7,8 @@ No frameworks. Every file has comments, so it is easy to read and edit.
 
 | Role     | Email               | Password      |
 |----------|---------------------|---------------|
-| Admin    | admin@X-Mas.test     | admin123      |
-| Customer | customer@X-Mas.test  | customer123   |
+| Admin    | admin@Xi-Mas.test     | admin123      |
+| Customer | customer@Xi-Mas.test  | customer123   |
 
 Change the admin password after your first login (see "Change the admin password" below).
 
@@ -29,10 +29,10 @@ Change the admin password after your first login (see "Change the admin password
    define('DB_HOST', 'localhost');
    define('DB_USER', 'root');
    define('DB_PASS', '');
-   define('DB_NAME', 'tech_store');
+   define('DB_NAME', 'XI-MAS');
    ```
    Only change these if you set a MySQL password or use another database name.
-6. **Open the website:** <http://localhost/tech-store/>
+6. **Open the website:** <http://localhost/XI-MAS/>
 
 Open the folder in VS Code with **File > Open Folder** and choose `tech-store`.
 
@@ -45,7 +45,7 @@ The site detects its own folder automatically. If your folder has another name o
 ## 2. Log in as admin
 
 1. Go to <http://localhost/tech-store/login.php>.
-2. Log in with `admin@X-Mas.test` / `admin123`.
+2. Log in with `admin@Xi-Mas.test` / `admin123`.
 3. You land on the **Admin Dashboard** (`/admin/`). It shows Total Products, Customers, Orders and Sales.
 
 The admin navbar shows **Admin Dashboard, Logout, Register**. Register lets the admin create customer accounts.
